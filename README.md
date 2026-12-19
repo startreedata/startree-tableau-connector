@@ -7,10 +7,7 @@ We are working on making this connector available in the Tableau Exchange. For n
 ## Installation & Usage
 * Pinot setup requires JDK 11 and Maven 3.6
 
-* Download the driver jars. When using Pinot 1.0.0, the driver versions below will be needed
-    - async-http-client-2.12.3.jar
-    - calcite-core-1.30.0.jar
-    - [pinot-jdbc-client-1.0.0-hotfix-shaded.jar](https://mvnrepository.com/artifact/org.apache.pinot/pinot-jdbc-client)
+* Download the shaded [Apache Pinot JDBC driver](https://mvnrepository.com/artifact/org.apache.pinot/pinot-jdbc-client) JAR for a supported release compatible with your Pinot cluster.
 
 * Copy the driver to the Tableau drivers directory
     - On Mac: `~/Library/Tableau/Drivers/`
